@@ -1,0 +1,21 @@
+producer/producer_.py
+  s_309441dc64cc69::t_ec885332c50cd3 5,8
+pyproject.toml
+  s_309441dc64cc69::t_feeeea360349f2 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "edd2e5862e4682f5b6d96e09aae842149e769766",
+  "prompts": {},
+  "sessions": {
+    "s_309441dc64cc69": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_0f0288b11ffe5HBozgng4jEkCj",
+        "model": "unknown"
+      },
+      "human_author": "pritamscodee <codewithpritam29@gmail.com>"
+    }
+  }
+}
