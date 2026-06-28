@@ -1,0 +1,21 @@
+pyproject.toml
+  s_309441dc64cc69::t_9d7d535d92062a 9
+uv.lock
+  s_309441dc64cc69::t_47b11719bba136 31-41,288-296,303-304,308-312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "b7fa801180745197bd32d18c3b10128cf34e343b",
+  "prompts": {},
+  "sessions": {
+    "s_309441dc64cc69": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_0f0288b11ffe5HBozgng4jEkCj",
+        "model": "unknown"
+      },
+      "human_author": "pritamscodee <codewithpritam29@gmail.com>"
+    }
+  }
+}
